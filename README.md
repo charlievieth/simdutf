@@ -16,7 +16,7 @@ simdutf library build this library with the `libsimdutf` build tag.
 ## simdutf version
 
 This library bundles [simdutf](https://github.com/simdutf/simdutf/) version
-[v9.3.3](https://github.com/simdutf/simdutf/releases/tag/v9.3.3).
+[v9.5.1](https://github.com/simdutf/simdutf/releases/tag/v9.5.1).
 The [SIMDUTF_VERSION](./SIMDUTF_VERSION) file contains the current version of
 the bundled simdutf version.
 
